@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pastel-pink: #FFD6E5;
+  --color-soft-lavender: #E8DDFD;
+  --color-cream: #FFF9F0;
+  --color-baby-blue: #DDF2FF;
+  --color-rose-pink: #F6A6C1;
+  --color-dark-plum: #56364E;
+  --color-plum-soft: #7E5A75;
+  --color-mint-soft: #E0F7EE;
+  --color-peach-soft: #FFE4D1;
+  --color-choco: #6F4535;
+  --font-display: "Fredoka", system-ui, -apple-system, sans-serif;
+  --font-body: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-handwriting: "Caveat", cursive;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-dark-plum);
+    background: linear-gradient(155deg, #FFF9F0 0%, #FFD6E5 42%, #E8DDFD 78%, #DDF2FF 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+}
+
+/* Soft storybook paper texture & card styling */
+.kawaii-card {
+  background: rgba(255, 249, 240, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 14px 36px -10px rgba(86, 54, 78, 0.16),
+    0 4px 12px rgba(246, 166, 193, 0.22),
+    inset 0 2px 0 rgba(255, 255, 255, 0.95);
+}
+
+.kawaii-btn {
+  font-family: var(--font-display);
+  box-shadow:
+    0 6px 0 rgba(86, 54, 78, 0.14),
+    0 12px 24px -8px rgba(246, 166, 193, 0.5);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.kawaii-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 0 rgba(86, 54, 78, 0.14),
+    0 16px 28px -8px rgba(246, 166, 193, 0.58);
+}
+
+.kawaii-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 2px 0 rgba(86, 54, 78, 0.14),
+    0 6px 14px -6px rgba(246, 166, 193, 0.4);
+}
+
+/* Stationery lined letter background */
+.letter-paper {
+  background-color: #FFFBF4;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(246, 166, 193, 0.22) 31px,
+      rgba(246, 166, 193, 0.22) 32px
+    );
+  box-shadow:
+    0 18px 40px -12px rgba(86, 54, 78, 0.18),
+    0 0 0 3px rgba(255, 214, 229, 0.6),
+    inset 0 0 30px rgba(255, 214, 229, 0.18);
+}
+
+/* Subtle dot pattern for kingdom arena */
+.polka-dots {
+  background-image: radial-gradient(rgba(246, 166, 193, 0.28) 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
