@@ -43,9 +43,9 @@ export const THEME_COLORS = {
 export const GAME_COPY = {
   welcome: {
     badge: 'Operation: Defeat the Cramp Monster',
-    heading: 'Hey, you! 🌷',
+    heading: 'Hey, Bhumii! 🌷',
     subheading: "I heard someone's having a really difficult day...",
-    body: 'Well, I have a little mission for you.',
+    body: 'Well, your Uglu Buglu has a little mission for you.',
     cta: "LET'S SAVE THE DAY ♡",
   },
   intro: {
@@ -53,7 +53,7 @@ export const GAME_COPY = {
     monsterName: 'THE CRAMP MONSTER',
     dialogue: 'MWAHAHAHA! I HAVE ARRIVED TO RUIN YOUR DAY!',
     description:
-      'This little troublemaker has invaded the Flower Kingdom. We cannot let this continue.',
+      "This little troublemaker has invaded Bhumika's Flower Kingdom. We cannot let this continue.",
     cta: 'PREPARE FOR BATTLE!',
   },
   battle: {
@@ -64,7 +64,7 @@ export const GAME_COPY = {
     idleLines: [
       'Try your worst! I am immune to kindness!',
       'Hmph! Nobody even likes flowers anyway!',
-      'I brought drama AND a tiny grumpy cloud!',
+      'Hey Bhumii, I brought drama AND a tiny grumpy cloud!',
       'You dare challenge the Mighty Cramp Monster?',
     ],
     worriedLines: [
@@ -75,7 +75,7 @@ export const GAME_COPY = {
     ],
     terrifiedLines: [
       'WAIT STOP! I APOLOGIZE! I AM SORRY!',
-      'MY EVIL MANAGER IS GOING TO FIRE ME!',
+      'OKAY BHUMII, TELL UGLU BUGLU TO CALL OFF THE FLOWERS!',
       'NOT ANOTHER ATTACK! I JUST WANTED ATTENTION!',
       'PLEASE, I AM MELTING INTO GLITTER!',
     ],
@@ -84,7 +84,7 @@ export const GAME_COPY = {
   victory: {
     heading: 'YOU DID IT!!! 🎉',
     subheading: 'THE FLOWER KINGDOM HAS BEEN SAVED!',
-    body: "Congratulations, you're officially the strongest person in this kingdom.",
+    body: "Congratulations Bhumii, you're officially the strongest person in this kingdom.",
     cta: 'CLAIM YOUR REWARD 🎁',
   },
   gift: {
@@ -92,7 +92,8 @@ export const GAME_COPY = {
     tapHint: 'Tap the gift box to open it!',
     message:
       "If I could, I'd give you a million flowers today. Until then, here's your little virtual garden. 🌷",
-    subMessage: 'Sending you all the softness, snacks, and good vibes.',
+    subMessage:
+      'Sending you all the softness, snacks, and good vibes. — Your Uglu Buglu',
     cta: 'PLAY AGAIN ♡',
   },
 } as const;
@@ -180,12 +181,12 @@ export const ATTACKS: AttackDefinition[] = [
 // Feel free to customize the title, paragraphs, and sign-off!
 // ============================================================
 export const LETTER_CONTENT = {
-  envelopeLabel: 'For you 💌',
+  envelopeLabel: 'For Bhumii 💌',
   envelopeHint: 'Tap to open your little letter',
-  dateStamp: 'From the Flower Kingdom',
+  dateStamp: 'From your Uglu Buglu',
   title: 'A Little Note For You',
   paragraphs: [
-    'Hey, pretty girl. ❤️',
+    'Hey, Bhumii. ❤️',
     "I know today isn't exactly the best day, and I wish I could be there to make things a little easier.",
     'So I made you this tiny little world. It might not fix anything, but hopefully it gives you a reason to smile for a little while.',
     "Remember that you don't have to be cheerful all the time. You can be grumpy, dramatic, sleepy or completely unproductive.",
@@ -193,6 +194,7 @@ export const LETTER_CONTENT = {
     'And for the record, I think you did a pretty great job defeating that stupid monster.',
     'Take care of yourself, okay?',
     'Sending you the biggest virtual hug. ❤️',
+    '— Your Uglu Buglu',
   ],
   continueCta: 'ONE LAST SURPRISE 🎁',
   skipCta: 'Show all text',

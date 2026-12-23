@@ -200,7 +200,7 @@ export function LetterScreen({ onNext, reducedMotion }: LetterScreenProps) {
                 </button>
               ) : (
                 <span className="text-xs font-bold text-[#A27A94]">
-                  With lots of flowers & good vibes ♡
+                  From your Uglu Buglu, with flowers & good vibes ♡
                 </span>
               )}
 
